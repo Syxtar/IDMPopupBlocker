@@ -38,3 +38,8 @@ Nothing is added to or modified in the IDM folder; `IDMan.exe` stays original.
 - **Quick test without opening the popup**: `IDMPopupBlocker.cmd /test` → exit code 0 means no popup appeared.
 - **Turn the patch off permanently**: run `[3] Restore`; the watcher stops, autostart is removed, IDM behaves normally again.
 - **Full cleanup**: after Restore, delete the `%LOCALAPPDATA%\IDMPopupBlocker` folder.
+
+## License
+
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0).
+See [LICENSE](LICENSE) for the full license text.
